@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ankita Chakraborty | Cornell Applied Economics &amp; Management</title>
+<meta name="description" content="Ankita Chakraborty is a Cornell Applied Economics and Management student and incoming 2027 Summer Analyst at J.P. Morgan, Commercial &amp; Specialized Industries.">
+<meta property="og:title" content="Ankita Chakraborty">
+<meta property="og:description" content="Cornell Applied Economics &amp; Management ’28. Incoming Summer Analyst, J.P. Morgan Commercial &amp; Specialized Industries.">
+<meta property="og:image" content="profile.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7f5f2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f5f2; --ink:#1b2433; --muted:#5b6575; --rule:#d9d5ce; --accent:#a31d24; --panel:#efece7;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#15191f; --ink:#ece9e4; --muted:#a2a9b5; --rule:#2e3540; --accent:#ee8b8f; --panel:#1c2129}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 var(--sans);
+  padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+
+/* Hero */
+.hero{padding:2.5rem 0 2rem;display:grid;gap:1.75rem}
+.portrait{width:100%;max-width:20rem;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:50% 0;border-radius:.25rem;display:block;background:var(--panel)}
+h1{font:600 clamp(2.6rem,10vw,4.75rem)/1 var(--serif);letter-spacing:-.02em;margin:0 0 1rem}
+.role{font:400 clamp(1.1rem,3.4vw,1.4rem)/1.4 var(--serif);margin:0 0 .35rem;max-width:34rem}
+.role strong{font-weight:600}
+.school{margin:0 0 1.5rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{display:inline-flex;align-items:center;min-height:2.9rem;padding:0 1.15rem;border:1.5px solid var(--ink);
+  border-radius:.25rem;text-decoration:none;font-weight:500}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.btn.primary{color:#15191f}}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+@media (min-width:46rem){
+  .hero{grid-template-columns:1fr 18rem;align-items:center;gap:3rem;padding:3.5rem 0 3rem}
+  .portrait{order:2}
+}
+
+/* Facts */
+.facts{display:grid;grid-template-columns:1fr 1fr;margin:0;padding:0;list-style:none;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.facts li{padding:1rem .25rem;border-bottom:1px solid var(--rule);font-size:.95rem;color:var(--muted)}
+.facts li:nth-last-child(-n+2){border-bottom:0}
+.facts b{display:block;font:600 1.6rem/1.2 var(--serif);color:var(--ink)}
+@media (min-width:46rem){
+  .facts{grid-template-columns:repeat(4,1fr)}
+  .facts li{border-bottom:0;padding:1.25rem .25rem}
+  .facts li+li{padding-left:1.25rem;border-left:1px solid var(--rule)}
+}
+
+/* Sections */
+section{padding:3rem 0 .5rem}
+h2{font:600 1.75rem/1.2 var(--serif);margin:0 0 1.25rem}
+.about{max-width:38rem;font-size:1.05rem}
+.about p{margin:0}
+
+/* Ledger rows */
+.row{display:grid;gap:.35rem;padding:1.4rem 0;border-top:1px solid var(--rule)}
+.row:last-child{border-bottom:1px solid var(--rule)}
+.when{color:var(--muted);font-size:.9rem;font-variant-numeric:tabular-nums}
+.row h3{font:600 1.2rem/1.3 var(--serif);margin:0}
+.org{margin:0;color:var(--muted);font-size:.95rem}
+.row ul{margin:.6rem 0 0;padding-left:1.1rem;max-width:40rem}
+.row li{margin:.3rem 0}
+.row li::marker{color:var(--accent)}
+.row p.note{margin:.6rem 0 0;max-width:40rem}
+@media (min-width:46rem){
+  .row{grid-template-columns:11rem 1fr;gap:0 2rem}
+  .when{padding-top:.3rem}
+  .body{grid-column:2}
+}
+
+/* More */
+.more{display:grid;gap:1.5rem}
+.more dt{font-weight:600;margin-bottom:.2rem}
+.more dd{margin:0;color:var(--muted)}
+@media (min-width:46rem){.more{grid-template-columns:repeat(3,1fr);gap:2rem}}
+
+footer{margin-top:3.5rem;padding:2.25rem 0 2.5rem;background:var(--panel)}
+footer h2{margin-bottom:.5rem}
+footer p{margin:0 0 1rem;color:var(--muted)}
+.small{font-size:.85rem;margin-top:1.5rem}
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <header class="hero">
+      <img class="portrait" src="profile.jpg" width="900" height="1350" alt="Ankita Chakraborty, smiling, in a black blazer and white top">
+      <div>
+        <h1>Ankita Chakraborty</h1>
+        <p class="role"><strong>Incoming Summer Analyst, 2027</strong> at J.P. Morgan, Commercial &amp; Specialized Industries.</p>
+        <p class="school">Cornell University, Dyson School of Applied Economics &amp; Management, class of 2028</p>
+        <div class="actions">
+          <a class="btn primary" href="resume.pdf">Download resume</a>
+          <a class="btn" href="https://www.linkedin.com/in/ankita-chakraborty-80b82b280" rel="noopener">LinkedIn</a>
+          <a class="btn" href="mailto:ac2979@cornell.edu">Email</a>
+        </div>
+      </div>
+    </header>
+
+    <ul class="facts" aria-label="Highlights">
+      <li><b>3.62</b>GPA at Cornell</li>
+      <li><b>1 of 27</b>J.P. Morgan C&amp;SI fellows</li>
+      <li><b>600+</b>undergraduates represented</li>
+      <li><b>60+</b>CEOs surveyed in research</li>
+    </ul>
+
+    <section id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <div class="about">
+        <p>I study applied economics and management at Cornell, with hands-on work in credit analysis, private equity due diligence, financial modeling, and research on how small businesses adopt AI. I also lead student organizations on campus and run a climate nonprofit I founded in 2021.</p>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+
+      <article class="row">
+        <div class="when">Jun 2026 to present<br>Summer 2027 (incoming)</div>
+        <div class="body">
+          <h3>Commercial &amp; Specialized Industries Fellow</h3>
+          <p class="org">J.P. Morgan, Indianapolis, IN. Incoming Summer Analyst, Summer 2027.</p>
+          <ul>
+            <li>Selected as 1 of 27 fellows in the Commercial &amp; Specialized Industries track.</li>
+            <li>Completed a credit case study covering financial performance, industry dynamics, and lending recommendations.</li>
+            <li>Led an industry spotlight on healthcare and life sciences and joined client visits with bankers.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="when">Jun 2025 to present</div>
+        <div class="body">
+          <h3>Research Assistant</h3>
+          <p class="org">Emerging Markets Institute at Cornell</p>
+          <ul>
+            <li>Lead research on AI adoption and operational efficiency among small and medium enterprises in Southeast Asia.</li>
+            <li>Ran a mixed-methods study: surveyed 60+ CEOs and led 10 executive interviews to assess financial impact.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="when">Feb 2025 to present</div>
+        <div class="body">
+          <h3>President</h3>
+          <p class="org">Impact Investing at Cornell</p>
+          <ul>
+            <li>Carried out financial and market due diligence on 6 private equity and investment firms.</li>
+            <li>Wrote investment memoranda assessing each thesis, growth levers, and downside risks.</li>
+            <li>Grew the applicant pool by 150% through targeted outreach and brand positioning.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="when">Aug 2021 to present</div>
+        <div class="body">
+          <h3>Owner and CEO</h3>
+          <p class="org">R3Earth, 501(c)(3) nonprofit, Philadelphia, PA</p>
+          <ul>
+            <li>Founded and scaled a nonprofit aligned with UN SDG 13 (climate action), leading strategy and governance.</li>
+            <li>Secured external funding and built thought leadership across nine countries.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="when">Aug 2025 to Dec 2025</div>
+        <div class="body">
+          <h3>Financial Analyst</h3>
+          <p class="org">JelikaLite, start-up, Ithaca, NY</p>
+          <ul>
+            <li>Built integrated financial models for a start-up with $300K in capital, supporting liquidity planning and capital allocation.</li>
+            <li>Analyzed FDA regulatory pathways and market size for a neuromodulation technology platform.</li>
+            <li>Created investor presentations and materials for senior management.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="leadership" aria-labelledby="lead-h">
+      <h2 id="lead-h">Leadership at Cornell</h2>
+
+      <article class="row">
+        <div class="when">Feb 2025 to present</div>
+        <div class="body">
+          <h3>President, Dyson Undergraduate Council</h3>
+          <p class="note">Lead a representative body of 600+ undergraduates, set priorities, and oversee council-wide initiatives and large events.</p>
+        </div>
+      </article>
+      <article class="row">
+        <div class="when">Dec 2025 to present</div>
+        <div class="body">
+          <h3>Student Representative, Dean’s Student Advisory Council</h3>
+          <p class="note">Elected as 1 of 10 representatives advising the Dean’s Office on priorities for Dyson undergraduates.</p>
+        </div>
+      </article>
+      <article class="row">
+        <div class="when">Aug 2024 to present</div>
+        <div class="body">
+          <h3>Fellow, Dyson Leadership Fellows</h3>
+          <p class="note">Chosen from 125+ applicants for a program built around decision-making, case-based problem solving, and executive coaching.</p>
+        </div>
+      </article>
+      <article class="row">
+        <div class="when">Aug 2025 to present</div>
+        <div class="body">
+          <h3>Fellow, Dyson Traditions Fellows</h3>
+          <p class="note">Selected as part of a group under 4% of undergraduates. Completed 100+ annual service hours for university initiatives and 150+ hours of community engagement.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills" aria-labelledby="more-h">
+      <h2 id="more-h">Skills and more</h2>
+      <dl class="more">
+        <div><dt>Skills</dt><dd>Microsoft Excel (advanced), PowerPoint, Word, Bloomberg Terminal, Spanish (intermediate), AI tools including ChatGPT and Claude</dd></div>
+        <div><dt>Coursework and programs</dt><dd>Financial Accounting, Finance, Managerial Economics, Microeconomics, Spreadsheet Modeling. J.P. Morgan Career.edYOU; Harvard Extension School; Columbia Climate School (Chile and Argentina)</dd></div>
+        <div><dt>Interests</dt><dd>Global travel and cuisine, learning languages, computer graphics and 3D modeling, fencing, bowling, volunteering, baking</dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>The fastest way to reach me is email.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:ac2979@cornell.edu">ac2979@cornell.edu</a>
+        <a class="btn" href="https://www.linkedin.com/in/ankita-chakraborty-80b82b280" rel="noopener">LinkedIn</a>
+        <a class="btn" href="resume.pdf">Resume (PDF)</a>
+      </div>
+      <p class="small">© 2026 Ankita Chakraborty</p>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
